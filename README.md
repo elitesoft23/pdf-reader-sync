@@ -25,7 +25,7 @@ The Windows app works locally and syncs PDFs and annotations with the Android ap
 
 ## System requirements
 
-Windows 10 or later.
+Windows 10 or later (64-bit).
 
 ## Support
 
